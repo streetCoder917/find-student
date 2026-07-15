@@ -1,0 +1,48 @@
+/* install jetBrains-Mono Font */
+@import url('./jetBrainsMonoFont.css');
+
+* {
+    font-family: 'jetBrains Mono';
+}
+
+#header {
+    text-align: center;
+    font-family: sans-serif;
+    letter-spacing: 1.1px;
+}
+
+.container {
+    text-align: center;
+}
+
+.container input, .container button {
+    font-size: 17px;
+    padding: 10px;
+    
+}
+
+.container input {
+    width: 250px;
+}
+
+.container button {
+    cursor: pointer;
+    width: 120px;
+}
+
+#stud {
+    text-align: center;
+}
+
+#result {
+    background: gold;
+    color: #000000;
+    border-radius: 15px;
+    height: 100px;
+    width: 500px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
